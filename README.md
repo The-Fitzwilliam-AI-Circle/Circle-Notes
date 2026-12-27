@@ -39,8 +39,6 @@ Each monthly folder contains:
 
 ## Reading List
 
-> **Note:** Readings for months past June are tentative and may be changed as the programme develops.
-
 ### Month 0 — Primer Materials
 
 *Complete before the programme begins.*
@@ -103,6 +101,7 @@ Discussion prompts [here](https://docs.google.com/document/d/1ktO3FDOHOfPO17mlU_
 Discussion prompts [here](https://docs.google.com/document/d/1mLPt_kP8Jq63YZUayqpo2q0fOCa9Fn6e2Hp3hnw2puM/edit?usp=sharing)
 
 **Reading group:** Saturday, May 16th, 3pm
+**Technical lab:** Tuesday, May 26th — reproducing the scaling laws for GPT-2 ([lab materials](https://github.com/The-Fitzwilliam-AI-Circle/Labs/tree/main/scaling-lab))
 
 #### Core
 
@@ -131,6 +130,7 @@ Discussion prompts [here](https://docs.google.com/document/d/1mLPt_kP8Jq63YZUayq
 Discussion prompts [here](https://docs.google.com/document/d/1yKiM335hheUFRGDZfFMv4Qsui1BFYtp-sz8_LKoeJcQ/edit?usp=sharing)
 
 **Reading group:** Saturday, June 13th, 3pm
+**Technical lab:** Monday, June 22nd — training [GRPO-based](https://cameronrwolfe.substack.com/p/grpo) reasoning models ([lab materials](https://github.com/The-Fitzwilliam-AI-Circle/Labs/tree/main/grpo-reasoning))
 
 #### Core
 
@@ -151,124 +151,86 @@ Discussion prompts [here](https://docs.google.com/document/d/1yKiM335hheUFRGDZfF
 
 ---
 
-> The readings below are **tentative** and subject to change.
-
-### Month 4 — July: Decomposition
-
-*Breaking complex problems into tractable pieces.*
-
-#### Core
-
-- [Supervise Process, not Outcomes](https://ought.org/updates/2022-04-06-process)
-- [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](http://arxiv.org/abs/2305.10601)
-- [Iterated Distillation and Amplification](https://ai-alignment.com/iterated-distillation-and-amplification-157debfd1616)
-
-#### Supplemental
-
-- [Factored Verification: Detecting and Reducing Hallucination in Summarization](https://arxiv.org/abs/2310.10627)
-- [Training Verifiers to Solve Math Word Problems](https://arxiv.org/abs/2110.14168)
-- [Recursively Summarizing Books with Human Feedback](https://arxiv.org/abs/2109.10862)
-
----
-
-### Month 5 — August: Agents
-
-*Tool use, code execution, agentic scaffolding.*
-
-#### Core
-
-- [WebGPT: Browser-assisted question-answering with human feedback](https://arxiv.org/abs/2112.09332)
-- [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030)
-- [AI capabilities can be significantly improved without expensive retraining](http://arxiv.org/abs/2312.07413)
-
-#### Supplemental
-
-- [Measuring the impact of post-training enhancements](https://metr.github.io/autonomy-evals-guide/elicitation-gap/)
-- [TextGrad: Automatic "Differentiation" via Text](https://arxiv.org/abs/2406.07496)
-- [DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](http://arxiv.org/abs/2310.03714)
-- [Voyager: An Open-Ended Embodied Agent with Large Language Models](http://arxiv.org/abs/2305.16291)
-
----
-
-### Month 6 — September: Applications
-
-*LLMs applied to scientific discovery.*
-
-#### Core
-
-- [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131)
-- [Accurate structure prediction of biomolecular interactions with AlphaFold 3](https://www.nature.com/articles/s41586-024-07487-w)
-- [The Impact of Large Language Models on Scientific Discovery](http://arxiv.org/abs/2311.07361)
-
-#### Supplemental
-
-- [Towards an AI Co-Scientist](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/towards-an-ai-co-scientist/Towards_an_AI_Co-Scientist.pdf)
-- [Can large language models provide useful feedback on research papers?](http://arxiv.org/abs/2310.01783)
-- [Large Language Models Encode Clinical Knowledge](http://arxiv.org/abs/2212.13138)
-- [Automated Statistical Model Discovery with Language Models](http://arxiv.org/abs/2402.17879)
-
----
-
-### Month 7 — October: Uncertainty
-
-*Quantifying and communicating model uncertainty.*
-
-#### Core
-
-- [Teaching Models to Express Their Uncertainty in Words](https://arxiv.org/abs/2205.14334)
-- [Experts Don't Cheat: Learning What You Don't Know By Predicting Pairs](http://arxiv.org/abs/2402.08733)
-- [Approaching Human-Level Forecasting with Language Models](http://arxiv.org/abs/2402.18563)
-
-#### Supplemental
-
-- [Textual Bayes: Quantifying Uncertainty in LLM-Based Systems](https://arxiv.org/abs/2506.10060)
-- [TruthfulQA: Measuring How Models Mimic Human Falsehoods](https://arxiv.org/abs/2109.07958)
-- [What Evidence Do Language Models Find Convincing?](http://arxiv.org/abs/2402.11782)
-- [Consistency Checks for Language Model Forecasters](https://arxiv.org/abs/2412.18544)
-
----
-
-### Month 8 — November: Interpretability
+### Month 4 — July: Interpretability
 
 *What is going on in there?*
 
+**Reading group:** Saturday, July 11th
+**Technical lab:** Wednesday, July 22nd — [Chapter 1](https://www.arena.education/chapter1) of ARENA's material on transformer interpretability
+
 #### Core
+
+- [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html) ([Neel Nanda walkthrough](https://www.youtube.com/watch?v=KV5gbOmHbjU))
+- [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html) ([Neel Nanda walkthrough](https://www.youtube.com/watch?v=R3nbXgMnVqQ))
+- [Towards Monosemanticity: Decomposing Language Models with Dictionary Learning](https://transformer-circuits.pub/2023/monosemantic-features)
+
+#### Bonus
 
 - [Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet](https://transformer-circuits.pub/2024/scaling-monosemanticity/)
-- [Discovering Latent Knowledge in Language Models Without Supervision](https://arxiv.org/abs/2212.03827v1)
-- [Representation Engineering: A Top-Down Approach to AI Transparency](http://arxiv.org/abs/2310.01405)
-
-#### Supplemental
-
-- [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html)
-- [Language Models Represent Space and Time](http://arxiv.org/abs/2310.02207)
-- [Emergent World Representations](http://arxiv.org/abs/2210.13382)
-- [Opening the AI black box: program synthesis via mechanistic interpretability](https://arxiv.org/abs/2402.05110v1)
 
 ---
 
-### Month 9 — December: Discovery
+### Month 5 — August: Multimodality
 
-*Paradigms for scientific discovery.*
+**Reading group:** Saturday, August 1st
+**Technical lab:** Monday, August 17th — Hugging Face's [Introduction to Vision Language Models](https://huggingface.co/learn/smol-course/unit3/1) course ([Colab notebook](https://colab.research.google.com/github/huggingface/smol-course/blob/main/notebooks/4/4.ipynb))
 
 #### Core
 
-- [Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm](https://arxiv.org/abs/1712.01815) (AlphaZero)
-- [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](https://arxiv.org/abs/1911.08265) (MuZero)
-- [Reflexion: Language Agents with Verbal Reinforcement Learning](http://arxiv.org/abs/2303.11366)
+- Bishop & Bishop, [Deep Learning: Foundations and Concepts](https://www.bishopbook.com/), Multimodal Transformers (chapter 12.4, from page 394)
+- [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) (CLIP)
+- Bishop & Bishop, [Deep Learning: Foundations and Concepts](https://www.bishopbook.com/), Diffusion Models (chapter 20)
 
-#### Supplemental
+#### Bonus
 
-- [Decision Transformer: Reinforcement Learning via Sequence Modeling](https://arxiv.org/abs/2106.01345)
-- [Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback](http://arxiv.org/abs/2307.15217)
-- [Solving olympiad geometry without human demonstrations](https://www.nature.com/articles/s41586-023-06747-5)
-- [AlphaStar: Mastering the Real-Time Strategy Game StarCraft II](https://deepmind.com/blog/article/alphastar-mastering-real-time-strategy-game-starcraft-ii)
+- [Visual Instruction Tuning](https://arxiv.org/abs/2304.08485)
 
 ---
 
-### Month 10 — January: Synthesis
+### Month 6 — September: Evals
 
-*No new readings. Focus on consolidation, writing, and the closing symposium.*
+**Reading group:** Saturday, September 12th
+**Technical lab:** Friday, September 18th
+
+#### Core
+
+- [The LLM Evaluation Guidebook](https://huggingface.co/spaces/OpenEvals/evaluation-guidebook)
+- [The Anatomy of an LLM Benchmark](https://cameronrwolfe.substack.com/p/llm-bench)
+- [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
+
+---
+
+### Month 7 — October: Agents and Tool Use
+
+**Reading group:** Saturday, October 3rd (part of [Dublin AI Week](https://www.dublinaiweek.com/))
+**Technical lab:** Monday, October 5th ([lab materials](https://github.com/The-Fitzwilliam-AI-Circle/Labs/tree/main/agents-lab))
+
+#### Core
+
+- [AI Agents from First Principles](https://cameronrwolfe.substack.com/p/ai-agents)
+- [Agentic RL: Frameworks and Best Practices](https://cameronrwolfe.substack.com/p/agentic-rl)
+- [Patterns and problems in emerging multiagent systems](https://www.anthropic.com/research/multiagent-systems)
+
+#### Bonus
+
+- [Project Deal](https://www.anthropic.com/features/project-deal)
+- [Project Vend](https://www.anthropic.com/research/project-vend-2)
+
+---
+
+### Month 8 — November: Verification
+
+**Reading group:** Sunday, November 8th
+
+#### Core
+
+- [What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI](https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/)
+- [Navier–Stokes lost in translation – Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs](https://arxiv.org/html/2610.08144v1)
+- [Cheaters and whistleblowers in the agent swarm](https://institute.deepmind.com/essays/cheaters-and-whistleblowers-in-the-agent-swarm/)
+
+#### Bonus
+
+- [Formalizing Hironaka's resolution of singularities](https://resolution.org/post/formalizing-resolution-of-singularities)
 
 ---
 
